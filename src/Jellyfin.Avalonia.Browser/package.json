@@ -4,7 +4,7 @@
   "dependencies": {
     "hls.js": "1.7.4",
     "jassub": "2.5.38",
-    "libbitsub": "1.13.2"
+    "libbitsub": "1.13.3"
   },
   "devDependencies": {
     "esbuild": "0.28.2"
